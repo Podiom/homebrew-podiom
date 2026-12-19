@@ -1,30 +1,30 @@
 class Podiom < Formula
   desc "Thin orchestration layer for local LLM agents"
   homepage "https://github.com/Podiom/Podiom"
-  version "0.1.475"
+  version "0.1.482"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Podiom/Podiom/releases/download/v0.1.475/podiom_v0.1.475_darwin_arm64.tar.gz"
-      sha256 "e4df5fc0ded85909b7b6bc4c951a6e198cd0017132e9fe6a139223005bffcec6"
+      url "https://github.com/Podiom/Podiom/releases/download/v0.1.482/podiom_v0.1.482_darwin_arm64.tar.gz"
+      sha256 "28cd20abceef7d20e2a6d5cbc4e6c491d20de39aa3adfc68901667067752d64f"
     end
 
     on_intel do
-      url "https://github.com/Podiom/Podiom/releases/download/v0.1.475/podiom_v0.1.475_darwin_amd64.tar.gz"
-      sha256 "ad12af222d8d6b02b0e108b56c39751689d752095579d1b088d2d8001f81fa61"
+      url "https://github.com/Podiom/Podiom/releases/download/v0.1.482/podiom_v0.1.482_darwin_amd64.tar.gz"
+      sha256 "e8029d03c0327e97a3a832ea460070a233815c1338d14ae8cc09ffa9b684796f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Podiom/Podiom/releases/download/v0.1.475/podiom_v0.1.475_linux_arm64.tar.gz"
-      sha256 "abf2f42277a88ec5d4900314e0bc527a82219e32c459e2c5d179f800413c294f"
+      url "https://github.com/Podiom/Podiom/releases/download/v0.1.482/podiom_v0.1.482_linux_arm64.tar.gz"
+      sha256 "9d32e9a3a3dcfae531543d2002b685ba9047f0a0e41935dfb8e307da53ba5f4c"
     end
 
     on_intel do
-      url "https://github.com/Podiom/Podiom/releases/download/v0.1.475/podiom_v0.1.475_linux_amd64.tar.gz"
-      sha256 "0f8f70f8d86d605719db6c23fa90673903c540ab3d4d90ceefbc2e8fca39bde1"
+      url "https://github.com/Podiom/Podiom/releases/download/v0.1.482/podiom_v0.1.482_linux_amd64.tar.gz"
+      sha256 "8a1eb6719c8455daba81bc7554f938eaf3bf9e78044cb93237b706131d37012f"
     end
   end
 
